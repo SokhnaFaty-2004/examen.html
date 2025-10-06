@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="syle2.css">
+</head>
+<body> 
+
+<div class="contain_dash">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">Digital <span>School</span></div>
+      <ul class="menu">
+        <li><i class="fa-solid fa-grip"></i><a href="./dash.php">Dashboard</a></li>
+        <li><i class="fa-solid fa-user-graduate"></i><a href="etudiant.html">Liste des etudiants</a></li>
+        <li><i class="fas fa-plus"></i><a href="ajoutEtudiat.html">Ajout etudiant</a></li>
+        <li><i class="fa-solid fa-brain"></i><a href="Filiere.html">Liste des Filières</a></li>
+        <li><i class="fa-solid fa-signal"></i><a href="niveaux.html">Niveaux</a></li>
+         <li><i class="fa-solid fa-school"></i><a href="classe.html">Liste des Classes</a></li>
+        <li><i class="fa-solid fa-plus"></i><a href="AjoutClasse.html">Ajout Classe</a></li>
+      </ul>
+      <button class="logout" name="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>
+      <a href="index.html">Deconnexion</a>
+    </button>
+    
+    </aside>
+
+    <!-- Centre -->
+    <main class="centre">
+      <!-- Navbar -->
+      <nav class="navbar">
+        <div class="search">
+          <input type="search" placeholder="Search here...">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="user">
+          <p class="hello">Bonjour Sokhna Faty!</p>
+          <div class="userprofil">
+           
+          </div>
+        </div>
+</nav>
+<div class="cont_et">
+<div class="btAjout">
+    <h3>Classes</h3>
+    <button class="btAjoutbtn"><a href="AjoutClasse.html"><i class="fas fa-plus"></i>Ajouter une classe</a></button>
+</div>
+<div class="tableau">
+    <div class="filtreTableau">
+    <div class="tableFiltre">
+        <h3>Tableaux classes</h3>
+        <div class="inputs">
+        <input type="txt" placeholder="fitrer pas niveau">
+        <input type="txt" placeholder="fitrer pas filiere">
+        </div>
+    </div>
+    <table>
+<thead>
+    <tr>
+        <td>CODE</td>
+        <td>LIBELLE</td>
+        <td>FILIERE</td>
+        <td>NIVEAU</td>
+        <td>ACTION</td>
+    </tr>
+</thead>
+<tr>
+  <td>L1DEV</td>
+        <td>L1 A</td>
+        <td>Developpement Web</td>
+        <td>Licence 1</td>
+        <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+<tr>
+  <td>L2DES</td>
+        <td>L2 A</td>
+        <td>DESIGN UI/UX</td>
+        <td>Licence 2</td>
+        <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+<tr>
+  <td>L1LOG</td>
+        <td>L1 B</td>
+        <td>Software Engenering</td>
+        <td>Licence 1</td>
+         <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+<tr>
+  <td>L3DS</td>
+        <td>L3 A</td>
+        <td>Data Sciences</td>
+        <td>Licence 3</td>
+          <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+<tr>
+  <td>L1MD</td>
+        <td>L1 C</td>
+        <td>Marketing Digital</td>
+        <td>Licence 1</td>
+         <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+<tr>
+  <td>L3MD</td>
+        <td>L3 B</td>
+        <td>Marketing Digital</td>
+        <td>Licence 3</td>
+         <td><i class="fas fa-edit"></i>
+        <i class="fas fa-trash"></i>
+        </td>
+</tr>
+
+    </table>
+
+</div>
+</div>
+    </div>
+
+
+
+
+
+
+</main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+/* Page de connexion/Page d'inscription */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.logo span {
+  color: #1984DC;
+}
+
+.principal {
+  width: 100%;
+  min-height: 97vh;
+  background-color: rgba(128,128,128,0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contain {
+  width: 90%;
+  max-width: 1200px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  display: flex;
+  justify-content: space-between;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.img {
+  flex: 1;
+  background: url('./thisisengineering-sbVu5zitZt0-unsplash.jpg') center/cover no-repeat;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+
+.connexion {
+  flex: 1;
+  padding: 2rem;
+}
+
+
+label {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.2rem;
+  border: 0;
+  border-bottom: 2px solid #ccc;
+  box-sizing: border-box;
+}
+
+.btn1 {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1rem;
+  border-radius: 50px;
+  background-color: #1984DC;
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+.btn1 a{
+  color: white;
+  text-decoration: none;
+}
+
+.btn1:hover {
+  background-color: #0f6cb8;
+}
+
+.switch {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.switch a {
+  color: #1984DC;
+  text-decoration: none;
+}
+
+.switch a:hover {
+  text-decoration: underline;
+}
+
+/* ----- Différences inscription / connexion ----- */
+
+body.page-login .connexion{
+  gap: 0.5rem;    
+}
+
+/* ----- Tablette ----- */
+@media (max-width: 1024px) and (min-width: 768px) {
+  .contain {
+    max-width: 900px;    
+    padding: 1.5rem;    
+  }
+
+  .img {
+    border-radius: 20px;
+    padding: 1rem;
+  }
+
+ 
+
+  input, .btn1  {
+    font-size: 15px;    
+  }
+
+  h1, h2 {
+    font-size: 90%;     
+  }
+}
+
+
+/* ----- Téléphone ----- */
+@media (max-width: 767px) {
+  .contain {
+    flex-direction: column-reverse; /* Image en dessous */
+    padding: 1rem;
+  }
+
+  .img {
+    height: 200px;
+    padding: 1rem;
+    font-size: 14px;
+    border-radius: 20px;
+  }
+
+  input, .btn1 {
+    font-size: 14px;
+  }
+}

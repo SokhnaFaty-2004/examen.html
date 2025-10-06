@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="syle2.css">
+</head>
+<body> 
+
+<div class="contain_dash">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">Digital <span>School</span></div>
+      <ul class="menu">
+        <li><i class="fa-solid fa-grip"></i><a href="dash.html">Dashboard</a></li>
+        <li><i class="fa-solid fa-user-graduate"></i><a href="./etudiant.html">Liste des etudiants</a></li>
+        <li><i class="fas fa-plus"></i><a href="ajoutEtudiat.html">Ajout etudiant</a></li>
+        <li><i class="fa-solid fa-brain"></i><a href="Filiere.html">Liste des Filières</a></li>
+        <li><i class="fa-solid fa-signal"></i><a href="niveaux.html">Niveaux</a></li>
+         <li><i class="fa-solid fa-school"></i><a href="classe.html">Liste des Classes</a></li>
+        <li><i class="fa-solid fa-plus"></i><a href="AjoutClasse.html">Ajout Classe</a></li>
+      </ul>
+      <button class="logout" name="logout"><i class="fa-solid fa-arrow-right-from-bracket"></i>
+      <a href="index.html">Deconnexion</a>
+    </button>
+    
+    </aside>
+
+    <!-- Centre -->
+    <main class="centre">
+      <!-- Navbar -->
+      <nav class="navbar">
+        <div class="search">
+          <input type="search" placeholder="Search here...">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="user">
+          <p class="hello">Bonjour Sokhna Faty!</p>
+          <div class="userprofil">
+           
+          </div>
+        </div>
+</nav>
+<div class="contain">
+    <div class="add"><h3>Ajout Classe</h3></div>
+    <div class="addform">
+<h4>Formulaire d'ajout</h4>
+  
+    <form action="">
+        <div class="input-label">
+            <label for="">Libelle :</label>
+            <input type="text" placeholder="Veuillez entrer la libelle">
+        </div>
+         <div class="input-label">
+            <label for="">Code :</label>
+            <input type="text" placeholder="Veuillez entrer la code">
+        </div>
+         <div class="input-label">
+            <label for="">Filiere</label>
+            <!-- <input type="text" placeholder="Veuillez entrer la filiere"> -->
+             <select name="filiere" id="">
+              <option value="selection">Selectionner</option>
+              <option value="data_s">Data Sciences</option>
+              <option value="web_D">Web Developpement</option>
+              <option value="design_u"> Design UI/UX</option>
+              <option value="software"> Software Engenering</option>
+              <option value="Pschology"> Pschology</option>
+              <option value="civil">Genie Civil</option>
+              <option value="digital">Marketing Digital</option>
+             
+             </select>
+
+        </div>
+         <div class="input-label">
+            <label for="">Niveau</label>
+             <select name="niveau" id="">
+              <option value="selection">Selectionner</option>
+              <option value="l1">Licence 1</option>
+              <option value="l2">Licence 2</option>
+              <option value="l3">Licence 3</option>
+              </select>
+      
+        </div>
+        <button class="btnajoutclaetu"><a href="">Ajouter</a></button>
+    </form>
+      </div>
+</div>
+</div>
+</main>
+</body>
+</html>
